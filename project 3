@@ -1,0 +1,40 @@
+Motiva – Emotional Support Chatbot System 
+
+Motiva is an AI-based chatbot designed to provide emotional support and motivation to users through text-based conversation. It helps people who feel stress, loneliness, or mental pressure by offering a safe space to express their feelings.
+
+🎯 Objective
+To provide instant emotional support
+To make users feel heard and understood
+To deliver motivational and positive responses
+To be available 24/7 without judgment
+
+⚙️ How It Works
+User types a message (feeling or emotion)
+System processes the input
+AI generates a supportive response
+Reply is shown instantly to the user
+
+🛠️ Technologies Used
+Frontend: HTML, CSS, JavaScript
+Backend: PHP
+Database: MySQL
+Tools: XAMPP, Visual Studio Code
+AI API for chatbot responses
+
+📦 Main Modules
+User Interface (chat screen)
+Chat Processing
+AI Response Generation
+Database Management
+Security Module
+
+🌟 Key Features
+Easy-to-use interface
+Real-time responses
+Secure chat storage
+No login required
+Available anytime
+
+🚀 Conclusion
+
+Motiva shows how AI can be used to support mental well-being by providing a simple, private, and always-available chatbot for emotional help.
